@@ -13,8 +13,8 @@ training program to educate the next generation of top-notch European resilience
  
 <ul>
     <li> <a href="{{'/2026/09/25/school-1.html' | relative_url}}">  School 1: Model-based provable guarantees </a></li>
-    <li> School 2: Data-driven approaches to resilience and safety </li>
-    <li> School 3: Human-centered approaches to trusted resilience </li>
+    <li> <a href="{{'/2026/12/12/school-2.html' | relative_url}}"> School 2: Data-driven approaches to resilience and safety </a></li>
+    <li> <a href="{{'/2026/12/14/school-3.html' | relative_url}}"> School 3: Human-centered approaches to trusted resilience </a></li>
     <li> Applied Research Seminar 1: CI in Transportation Sector </li>
     <li> Applied Research Seminar 2: CI in Energy Sector  </li>
     <li> Applied Research Seminar 3: CI in Water Sector</li>

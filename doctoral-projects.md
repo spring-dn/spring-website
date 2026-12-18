@@ -1,9 +1,15 @@
 ---
 layout: page
-title: Open DC Positions / PhD positions
+title: DC Positions / PhD positions
 permalink: /doctoral-projects/
 ---
 
+<div style="background: var(--eu-blue-soft); border-left: 4px solid var(--eu-blue); padding: 1.2rem 1.5rem; margin: 2rem 0; border-radius: var(--radius);">
+  <h3 style="margin-top: 0; color: var(--eu-blue);">Recruitment completed</h3>
+  <p style="margin-bottom: 0;">All 15 SPRING Doctoral Candidate positions have been filled, and applications are closed. The project descriptions below are kept for reference.</p>
+</div>
+
+{% comment %} Recruitment information, hidden after recruitment ended.
 <div style="background: var(--eu-blue-soft); border-left: 4px solid var(--eu-blue); padding: 1.2rem 1.5rem; margin: 2rem 0; border-radius: var(--radius);">
   <h3 style="margin-top: 0; color: var(--eu-blue);">Application Information</h3>
   <p style="margin-bottom: 0.5rem;"><strong>Application deadline:</strong> 1st April 2026 </p>
@@ -104,8 +110,10 @@ The recruitment process consists of the following steps:
 
 </div>
 
+{% endcomment %}
+
 <p>
-<strong> Below  are the complete list and  the detailed descriptions of  the 15 SPRING Doctoral Candidate (DC) positions available. </strong><br> Each DC focuses on a specific aspect of resilience in large-scale critical infrastructures and is hosted by one of the beneficiary institutions.
+<strong> Below are the complete list and the detailed descriptions of the 15 SPRING Doctoral Candidate (DC) positions. </strong><br> Each DC focuses on a specific aspect of resilience in large-scale critical infrastructures and is hosted by one of the beneficiary institutions.
 Each doctoral project combines methodological research with case studies and secondments in water,
 energy and/or transport infrastructures. 
   </p>
@@ -117,7 +125,7 @@ energy and/or transport infrastructures.
 <details>
   <summary>DC1 – Physics-informed adversarial robustness of network models</summary>
   <div class="project-details">
-    <p><strong>Organisation/Institute:</strong> Universität Bielefeld (UNIBI) Germany <a href="www.uni-bielefeld.de">(www.uni-bielefeld.de)</a></p>
+    <p><strong>Organisation/Institute:</strong> Universität Bielefeld (UNIBI) Germany <a href="https://www.uni-bielefeld.de">(www.uni-bielefeld.de)</a></p>
     <p><strong>Supervisor:</strong> Prof. Barbara Hammer</p>
     <p><strong>Contacts:</strong> <a href="mailto:bhammer@techfak.uni-bielefeld.de">bhammer@techfak.uni-bielefeld.de</a>; </p>
 
@@ -170,10 +178,6 @@ Doctoral studies of Intelligent Systems at the  <a href="https://www.uni-bielefe
     <p>
 Remuneration is based on pay scale 13 of the collective agreement for the public sector in the federal states (TV-L), which currently amounts to a gross monthly salary <i>(Bruttogehalt)</i> of at least EUR 4629.74 (includes social security contributions and mobility allowance). Additional family allowance is provided if applicable.</p>
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-      <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-    </div>
     </div>
 </details>
 
@@ -227,10 +231,6 @@ M. S. Branicky: Multiple Lyapunov functions and other analysis tools for switche
     <h3>Salary</h3>
     <p>39,465€ per year as gross salary <i>(salaire brut)</i>  (includes social security contributions and mobility allowance). Additional family allowance is provided if applicable.</p>
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-      <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-    </div>
   </div>
 </details>
   
@@ -289,11 +289,6 @@ Q.P. Ha, et al., Partial state estimation for linear systems with output and inp
  
     
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-    <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-  
-    </div>
   </div>
 </details>
   
@@ -398,10 +393,6 @@ of Mathematics and Natural Sciences at the University of Oslo.
 depending on competences and experience. From the salary 2% is deducted in statutory contributions to the State Pension Fund. 
       </p>
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-        <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-  </div>
   </div>
 </details>
 
@@ -412,7 +403,7 @@ depending on competences and experience. From the salary 2% is deducted in statu
 <details>
   <summary>DC5 – Explaining complex drift phenomena in networked data</summary>
   <div class="project-details">
-    <p><strong>Organisation/Institute:</strong> Universität Bielefeld (UNIBI) Germany <a href="www.uni-bielefeld.de">(www.uni-bielefeld.de)</a></p>
+    <p><strong>Organisation/Institute:</strong> Universität Bielefeld (UNIBI) Germany <a href="https://www.uni-bielefeld.de">(www.uni-bielefeld.de)</a></p>
     <p><strong>Supervisor:</strong> Prof. Barbara Hammer</p>
     <p><strong>Contacts:</strong> <a href="mailto:bhammer@techfak.uni-bielefeld.de">bhammer@techfak.uni-bielefeld.de</a>; </p>
 
@@ -462,10 +453,6 @@ Doctoral studies of Intelligent Systems at the  <a href="https://www.uni-bielefe
     <p>
 Remuneration is based on pay scale 13 of the collective agreement for the public sector in the federal states (TV-L), which currently amounts to a gross monthly salary <i>(Bruttogehalt)</i> of at least EUR 4629.74 (includes social security contributions and mobility allowance). Additional family allowance is provided if applicable.</p>
 
-        <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-     <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-      </div>
   </div>
 </details>
 
@@ -516,11 +503,6 @@ Ciravegna, Gabriele, et al. "Human-Driven FOL Explanations of Deep Learning." IJ
 <h3>Salary</h3>
     <p>41,534 €/year as gross salary (includes social security contributions and mobility allowance). Additional family allowance is provided if applicable.</p>
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-    <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-
-    </div>
   </div>
 </details>
 
@@ -574,10 +556,6 @@ W. Lu, et al.: “Using Fully Homomorphic Encryption for Statistical Analysis of
 The gross  (Brutto) annual salary (including living and mobility allowances) will be 42,291€.    Additional family allowance is provided if applicable.
     </p>
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-      <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-    </div>
   </div>
 </details>
 
@@ -632,10 +610,6 @@ Romain Cayre, et al., OASIS: An Intrusion Detection System Embedded in Bluetooth
     The gross  (Brutto) annual salary (including living and mobility allowances) will be 42,291€.    Additional family allowance is provided if applicable.
     </p>
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-    <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-      </div>
   </div>
 </details>
 
@@ -690,10 +664,6 @@ Huang, et al. (2024). “V2X Cooperative Perception for Autonomous Driving: Rece
       The gross salary (Bruttogehalt) is approx 3,908€ per month or 46,896€ per annum (includes social security contributions and mobility allowance). The exact number depends on the personal situation of the candidate, e.g family allowance is provided if applicable.
     </p>
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-    <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-      </div>
   </div>
 </details>
 
@@ -753,10 +723,6 @@ SIEMENS (DE) M. A. Wischy, M33-M35, 3M, application for railways resilient opera
 
  
   
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-    <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-      </div>
    </div> 
 </details>
 
@@ -814,10 +780,6 @@ Y. Zhou, M. Panteli, et al., «System-level assessment of reliability and resili
     Gross salary is 34,151 €/year (includes social security contributions). An additional mobility allowance will be provided. Family allowance is provided, if applicable.
     </p>
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-    <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-      </div>
   </div>
 </details>
 
@@ -865,10 +827,6 @@ Madni, A.M., Madni, C.C. and Lucero, S.D., Leveraging digital twin technology in
 <h3>Salary</h3>
     Gross salary is 34,151 €/year (includes social security contributions). An additional mobility allowance will be provided. Family allowance is provided, if applicable.
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-    <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-      </div>
   </div>
 </details>
 
@@ -925,10 +883,6 @@ M. Fränzle, Y. Gao, S. Gerwinn: Constraint-Solving Techniques for the Analysis 
       The gross salary <i>(Bruttogehalt)</i> is at least 4,629.74€  per month or 55,556.88€ per annum (includes social security contributions and mobility allowance), with an increase based on experience. Additional family allowance is provided if applicable.
     </p>
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-    <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-      </div>
   </div>
 </details>
 
@@ -982,10 +936,6 @@ Applicants must hold a Master's degree or equivalent in computer science, mathem
     <p>
      The gross salary <i>(Bruttogehalt)</i> at TUG is 3,776.10 € (14 times a year) (includes social security contributions and mobility allowance). Additional family allowance is provided if applicable.</p>
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-    <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-      </div>
   </div>
 </details>
 
@@ -1040,10 +990,6 @@ Applicants must hold a Master's degree or equivalent in computer science, mathem
     <p>
      The gross salary <i>(Bruttogehalt)</i> at TUG is 3,776.10 € (14 times a year) (includes social security contributions and mobility allowance). Additional family allowance is provided if applicable.</p>
 
-    <div class="action-buttons">
-      <a href="{{ '/assets/consent_form_spring.pdf' | relative_url }}" class="btn btn-primary" target="_blank">Download consent form</a>
-        <a href="https://forms.gle/Ddzx69BumaSjFMvYA" class="btn btn-apply">Apply online for these positions</a>
-  </div>
   </div>
 </details>
 
